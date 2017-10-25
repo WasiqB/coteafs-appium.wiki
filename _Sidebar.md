@@ -2,7 +2,9 @@
 * [Home][home]
   * [Introduction][intro]
   * [Prerequisite][prerequisite]
+  * [Framework usage][usage]
 
 [home]: https://github.com/WasiqB/coteafs-appium/wiki
 [intro]: https://github.com/WasiqB/coteafs-appium/wiki/Introduction
 [prerequisite]: https://github.com/WasiqB/coteafs-appium/wiki/Prerequisites
+[usage]: https://github.com/WasiqB/coteafs-appium/wiki/Framework-Usage
