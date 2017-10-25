@@ -1,4 +1,28 @@
 # Welcome to the coteafs-appium wiki!!
-This is the wiki page where you can find all the details you want to know about coteafs-appium project.
+This is the wiki page for **coteafs-appium** which is one of the Module of **coteafs** suite. The details about this module is provided in this wiki in detail which will help you getting started with Appium Mobile Automation.
 
+This wiki contains the following sections which elaborates the section in detail:
 * [Introduction](https://github.com/WasiqB/coteafs-appium/wiki/Introduction)
+* [Prerequisites](https://github.com/WasiqB/coteafs-appium/wiki/Prerequisites)
+* Framework Usage
+  * Maven Dependency
+  * Project reference
+* Config File
+  * Supported Server configs
+  * Supported Device configs
+* Error Handling
+  * Error List
+* Logging
+* Verification
+  * Supported verification points
+* Handling Alerts
+* Handling Keyboards
+* Screenshots
+* Writing first Test
+  * Sample Config File
+  * Sample Setup Class
+  * Sample Activity Class
+  * Sample Action Class
+  * Sample Test Class
+* Sample Projects for reference
+* Feedback
