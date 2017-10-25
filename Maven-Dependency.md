@@ -1,0 +1,28 @@
+### If your project is a Maven project
+The framework can be used directly by adding dependency in the `POM.xml` file as shown below:
+```xml
+<dependency>
+  <groupId>com.github.wasiqb.coteafs</groupId>
+  <artifactId>appium</artifactId>
+  <version>2.0.0</version>
+</dependency>
+```
+> NOTE:
+Sometimes it is observed that due some conflicting dependencies for SnakeYa> ml and Google's Guava, you need to make sure you add exclusion in other library dependenceis (which is internally using an old version of the above mentioned library) which you may use in your pom along with this framework. This is how you do this:
+```xml
+<dependency>
+  <groupId>org.testng</groupId>
+  <artifactId>testng</artifactId>
+  <version>6.11</version>
+  <exclusions>
+    <exclusion>
+      <groupId>org.yaml</groupId>
+      <artifactId>snakeyaml</artifactId>
+    </exclusion>
+    <exclusion>
+      <groupId>com.google.guava</groupId>
+      <artifactId>guava</artifactId>
+    </exclusion>
+  </exclusions>
+</dependency>
+```
