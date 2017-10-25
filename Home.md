@@ -4,9 +4,7 @@ This is the wiki page for **coteafs-appium** which is one of the Module of **cot
 This wiki contains the following sections which elaborates the section in detail:
 * [Introduction](https://github.com/WasiqB/coteafs-appium/wiki/Introduction)
 * [Prerequisites](https://github.com/WasiqB/coteafs-appium/wiki/Prerequisites)
-* Framework Usage
-  * Maven Dependency
-  * Project reference
+* [Framework Usage](https://github.com/WasiqB/coteafs-appium/wiki/Framework-Usage)
 * Config File
   * Supported Server configs
   * Supported Device configs
