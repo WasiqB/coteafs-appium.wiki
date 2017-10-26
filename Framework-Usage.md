@@ -7,8 +7,8 @@ The framework can be used directly by adding dependency in the `POM.xml` file as
   <version>2.0.0</version>
 </dependency>
 ```
-> NOTE:
-Sometimes it is observed that due some conflicting dependencies for SnakeYa> ml and Google's Guava, you need to make sure you add exclusion in other library dependenceis (which is internally using an old version of the above mentioned library) which you may use in your pom along with this framework. This is how you do this:
+### NOTE:
+Sometimes it is observed that due some conflicting dependencies for SnakeYaml and Google's Guava, you need to make sure you add exclusion in other library dependenceis (which is internally using an old version of the above mentioned library) which you may use in your pom along with this framework. This is how you do this:
 ```xml
 <dependency>
   <groupId>org.testng</groupId>
