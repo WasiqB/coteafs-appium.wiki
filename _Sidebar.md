@@ -5,6 +5,7 @@
   * [Framework usage][usage]
   * [Config File][configFile]
     * [Supported Server settings][serverSetting]
+    * [Supported Device settings][deviceSetting]
 
 [home]: https://github.com/WasiqB/coteafs-appium/wiki
 [intro]: https://github.com/WasiqB/coteafs-appium/wiki/Introduction
@@ -12,3 +13,4 @@
 [usage]: https://github.com/WasiqB/coteafs-appium/wiki/Framework-Usage
 [configFile]: https://github.com/WasiqB/coteafs-appium/wiki/Config-File
 [serverSetting]: https://github.com/WasiqB/coteafs-appium/wiki/Supported-Server-Settings
+[deviceSetting]: https://github.com/WasiqB/coteafs-appium/wiki/Supported-Device-Settings
