@@ -17,3 +17,5 @@ This is very commonly encountered when we test Mobile or Tablet devices of Andro
 	System.out.println (message);
 	. . .
 ```
+### NOTE:
+Currently Appium only supports iOS native Alerts, hence, same is supported with coteafs-appium as well.
