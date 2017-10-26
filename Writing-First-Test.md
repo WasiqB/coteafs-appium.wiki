@@ -3,4 +3,4 @@ We will separate each of the following steps in it's individual sections and see
 * [Writing Setup Class](https://github.com/WasiqB/coteafs-appium/wiki/Sample-Setup-Class)
 * [Writing Activity Class](https://github.com/WasiqB/coteafs-appium/wiki/Sample-Activity-Class)
 * [Writing Action Class](https://github.com/WasiqB/coteafs-appium/wiki/Sample-Action-Class)
-* Writing Test Class
+* [Writing Test Class](https://github.com/WasiqB/coteafs-appium/wiki/Sample-Test-Class)
