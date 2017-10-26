@@ -13,7 +13,7 @@ This wiki contains the following sections which elaborates the section in detail
 * [Verification of Elements](https://github.com/WasiqB/coteafs-appium/wiki/Verification-of-Elements)
 * [Handling of Alerts](https://github.com/WasiqB/coteafs-appium/wiki/Handling-of-Alerts)
 * [Hiding Keyboards](https://github.com/WasiqB/coteafs-appium/wiki/Hiding-keyboards)
-* Screenshots
+* [Taking Screenshots](https://github.com/WasiqB/coteafs-appium/wiki/Taking-Screenshots)
 * Writing first Test
   * Sample Config File
   * Sample Setup Class
