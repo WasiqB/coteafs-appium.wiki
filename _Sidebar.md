@@ -12,6 +12,7 @@
   * [Handling of Alert][alerts]
   * [Hiding Keyboards][hideKeyboard]
   * [Taking Screenshot][screenshot]
+  * [Writing First Test][firstTest]
 
 [home]: https://github.com/WasiqB/coteafs-appium/wiki
 [intro]: https://github.com/WasiqB/coteafs-appium/wiki/Introduction
@@ -26,3 +27,4 @@
 [alerts]: https://github.com/WasiqB/coteafs-appium/wiki/Handling-of-Alerts
 [hideKeyboard]: https://github.com/WasiqB/coteafs-appium/wiki/Hiding-keyboards
 [screenshot]: https://github.com/WasiqB/coteafs-appium/wiki/Taking-Screenshots
+[firstTest]: https://github.com/WasiqB/coteafs-appium/wiki/Writing-First-Test
