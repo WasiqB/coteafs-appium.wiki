@@ -15,6 +15,7 @@
   * [Writing First Test][firstTest]
     * [Sample Config File][configFile]
     * [Sample Setup Class][setup]
+    * [Sample Activity Class][activity]
 
 [home]: https://github.com/WasiqB/coteafs-appium/wiki
 [intro]: https://github.com/WasiqB/coteafs-appium/wiki/Introduction
@@ -32,3 +33,4 @@
 [firstTest]: https://github.com/WasiqB/coteafs-appium/wiki/Writing-First-Test
 [configFile]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Config-File
 [setup]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Setup-Class
+[activity]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Activity-Class
