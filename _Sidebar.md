@@ -13,6 +13,7 @@
   * [Hiding Keyboards][hideKeyboard]
   * [Taking Screenshot][screenshot]
   * [Writing First Test][firstTest]
+    * [Sample Config File][configFile]
 
 [home]: https://github.com/WasiqB/coteafs-appium/wiki
 [intro]: https://github.com/WasiqB/coteafs-appium/wiki/Introduction
@@ -28,3 +29,4 @@
 [hideKeyboard]: https://github.com/WasiqB/coteafs-appium/wiki/Hiding-keyboards
 [screenshot]: https://github.com/WasiqB/coteafs-appium/wiki/Taking-Screenshots
 [firstTest]: https://github.com/WasiqB/coteafs-appium/wiki/Writing-First-Test
+[configFile]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Config-File
