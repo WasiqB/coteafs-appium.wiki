@@ -16,6 +16,7 @@
     * [Sample Config File][configFile]
     * [Sample Setup Class][setup]
     * [Sample Activity Class][activity]
+    * [Sample Action Class][action]
 
 [home]: https://github.com/WasiqB/coteafs-appium/wiki
 [intro]: https://github.com/WasiqB/coteafs-appium/wiki/Introduction
@@ -34,3 +35,4 @@
 [configFile]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Config-File
 [setup]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Setup-Class
 [activity]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Activity-Class
+[action]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Action-Class
