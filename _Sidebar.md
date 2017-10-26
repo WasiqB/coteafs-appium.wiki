@@ -14,6 +14,7 @@
   * [Taking Screenshot][screenshot]
   * [Writing First Test][firstTest]
     * [Sample Config File][configFile]
+    * [Sample Setup Class][setup]
 
 [home]: https://github.com/WasiqB/coteafs-appium/wiki
 [intro]: https://github.com/WasiqB/coteafs-appium/wiki/Introduction
@@ -30,3 +31,4 @@
 [screenshot]: https://github.com/WasiqB/coteafs-appium/wiki/Taking-Screenshots
 [firstTest]: https://github.com/WasiqB/coteafs-appium/wiki/Writing-First-Test
 [configFile]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Config-File
+[setup]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Setup-Class
