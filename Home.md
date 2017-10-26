@@ -6,7 +6,7 @@ This wiki contains the following sections which elaborates the section in detail
 * [Prerequisites](https://github.com/WasiqB/coteafs-appium/wiki/Prerequisites)
 * [Framework Usage](https://github.com/WasiqB/coteafs-appium/wiki/Framework-Usage)
 * [Config File](https://github.com/WasiqB/coteafs-appium/wiki/Config-File)
-  * Supported Server settings
+  * [Supported Server settings](https://github.com/WasiqB/coteafs-appium/wiki/Supported-Server-Settings)
   * Supported Device settings
 * Error Handling
   * Error List
@@ -24,3 +24,4 @@ This wiki contains the following sections which elaborates the section in detail
   * Sample Test Class
 * Sample Projects for reference
 * Feedback
+* Roadmap
