@@ -16,7 +16,7 @@ This wiki contains the following sections which elaborates the section in detail
 * [Taking Screenshots](https://github.com/WasiqB/coteafs-appium/wiki/Taking-Screenshots)
 * [Writing first Test](https://github.com/WasiqB/coteafs-appium/wiki/Writing-First-Test)
   * [Sample Config File](https://github.com/WasiqB/coteafs-appium/wiki/Sample-Config-File)
-  * Sample Setup Class
+  * [Sample Setup Class](https://github.com/WasiqB/coteafs-appium/wiki/Sample-Setup-Class)
   * Sample Activity Class
   * Sample Action Class
   * Sample Test Class
