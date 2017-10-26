@@ -7,6 +7,7 @@
     * [Supported Server settings][serverSetting]
     * [Supported Device settings][deviceSetting]
   * [Error Handling][error]
+  * [Logging][logging]
 
 [home]: https://github.com/WasiqB/coteafs-appium/wiki
 [intro]: https://github.com/WasiqB/coteafs-appium/wiki/Introduction
@@ -16,3 +17,4 @@
 [serverSetting]: https://github.com/WasiqB/coteafs-appium/wiki/Supported-Server-Settings
 [deviceSetting]: https://github.com/WasiqB/coteafs-appium/wiki/Supported-Device-Settings
 [error]: https://github.com/WasiqB/coteafs-appium/wiki/Error-Handling
+[logging]: https://github.com/WasiqB/coteafs-appium/wiki/Logging
