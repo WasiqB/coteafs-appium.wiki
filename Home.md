@@ -11,7 +11,7 @@ This wiki contains the following sections which elaborates the section in detail
 * [Error Handling](https://github.com/WasiqB/coteafs-appium/wiki/Error-Handling)
 * [Logging](https://github.com/WasiqB/coteafs-appium/wiki/Logging)
 * [Verification of Elements](https://github.com/WasiqB/coteafs-appium/wiki/Verification-of-Elements)
-* Handling Alerts
+* [Handling of Alerts](https://github.com/WasiqB/coteafs-appium/wiki/Handling-of-Alerts)
 * Handling Keyboards
 * Screenshots
 * Writing first Test
