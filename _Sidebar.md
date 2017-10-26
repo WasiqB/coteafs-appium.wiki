@@ -11,6 +11,7 @@
   * [Verification of Elements][verification]
   * [Handling of Alert][alerts]
   * [Hiding Keyboards][hideKeyboard]
+  * [Taking Screenshot][screenshot]
 
 [home]: https://github.com/WasiqB/coteafs-appium/wiki
 [intro]: https://github.com/WasiqB/coteafs-appium/wiki/Introduction
@@ -24,3 +25,4 @@
 [verification]: https://github.com/WasiqB/coteafs-appium/wiki/Verification-of-Elements
 [alerts]: https://github.com/WasiqB/coteafs-appium/wiki/Handling-of-Alerts
 [hideKeyboard]: https://github.com/WasiqB/coteafs-appium/wiki/Hiding-keyboards
+[screenshot]: https://github.com/WasiqB/coteafs-appium/wiki/Taking-Screenshots
