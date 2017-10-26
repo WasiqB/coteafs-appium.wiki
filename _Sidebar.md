@@ -4,9 +4,11 @@
   * [Prerequisite][prerequisite]
   * [Framework usage][usage]
   * [Config File][configFile]
+    * [Supported Server settings][serverSetting]
 
 [home]: https://github.com/WasiqB/coteafs-appium/wiki
 [intro]: https://github.com/WasiqB/coteafs-appium/wiki/Introduction
 [prerequisite]: https://github.com/WasiqB/coteafs-appium/wiki/Prerequisites
 [usage]: https://github.com/WasiqB/coteafs-appium/wiki/Framework-Usage
 [configFile]: https://github.com/WasiqB/coteafs-appium/wiki/Config-File
+[serverSetting]: https://github.com/WasiqB/coteafs-appium/wiki/Supported-Server-Settings
