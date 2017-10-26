@@ -10,6 +10,7 @@
   * [Logging][logging]
   * [Verification of Elements][verification]
   * [Handling of Alert][alerts]
+  * [Hiding Keyboards][hideKeyboard]
 
 [home]: https://github.com/WasiqB/coteafs-appium/wiki
 [intro]: https://github.com/WasiqB/coteafs-appium/wiki/Introduction
@@ -22,3 +23,4 @@
 [logging]: https://github.com/WasiqB/coteafs-appium/wiki/Logging
 [verification]: https://github.com/WasiqB/coteafs-appium/wiki/Verification-of-Elements
 [alerts]: https://github.com/WasiqB/coteafs-appium/wiki/Handling-of-Alerts
+[hideKeyboard]: https://github.com/WasiqB/coteafs-appium/wiki/Hiding-keyboards
