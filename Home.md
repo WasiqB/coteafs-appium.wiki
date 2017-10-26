@@ -10,8 +10,7 @@ This wiki contains the following sections which elaborates the section in detail
   * [Supported Device settings](https://github.com/WasiqB/coteafs-appium/wiki/Supported-Device-Settings)
 * [Error Handling](https://github.com/WasiqB/coteafs-appium/wiki/Error-Handling)
 * [Logging](https://github.com/WasiqB/coteafs-appium/wiki/Logging)
-* Verification
-  * Supported verification points
+* [Verification of Elements](https://github.com/WasiqB/coteafs-appium/wiki/Verification-of-Elements)
 * Handling Alerts
 * Handling Keyboards
 * Screenshots
