@@ -9,7 +9,7 @@ This wiki contains the following sections which elaborates the section in detail
   * [Supported Server settings](https://github.com/WasiqB/coteafs-appium/wiki/Supported-Server-Settings)
   * [Supported Device settings](https://github.com/WasiqB/coteafs-appium/wiki/Supported-Device-Settings)
 * [Error Handling](https://github.com/WasiqB/coteafs-appium/wiki/Error-Handling)
-* Logging
+* [Logging](https://github.com/WasiqB/coteafs-appium/wiki/Logging)
 * Verification
   * Supported verification points
 * Handling Alerts
