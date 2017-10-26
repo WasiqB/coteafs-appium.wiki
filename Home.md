@@ -7,7 +7,7 @@ This wiki contains the following sections which elaborates the section in detail
 * [Framework Usage](https://github.com/WasiqB/coteafs-appium/wiki/Framework-Usage)
 * [Config File](https://github.com/WasiqB/coteafs-appium/wiki/Config-File)
   * [Supported Server settings](https://github.com/WasiqB/coteafs-appium/wiki/Supported-Server-Settings)
-  * Supported Device settings
+  * [Supported Device settings](https://github.com/WasiqB/coteafs-appium/wiki/Supported-Device-Settings)
 * Error Handling
   * Error List
 * Logging
