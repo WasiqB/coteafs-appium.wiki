@@ -14,7 +14,7 @@ This wiki contains the following sections which elaborates the section in detail
 * [Handling of Alerts](https://github.com/WasiqB/coteafs-appium/wiki/Handling-of-Alerts)
 * [Hiding Keyboards](https://github.com/WasiqB/coteafs-appium/wiki/Hiding-keyboards)
 * [Taking Screenshots](https://github.com/WasiqB/coteafs-appium/wiki/Taking-Screenshots)
-* Writing first Test
+* [Writing first Test](https://github.com/WasiqB/coteafs-appium/wiki/Writing-First-Test)
   * Sample Config File
   * Sample Setup Class
   * Sample Activity Class
