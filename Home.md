@@ -12,7 +12,7 @@ This wiki contains the following sections which elaborates the section in detail
 * [Logging](https://github.com/WasiqB/coteafs-appium/wiki/Logging)
 * [Verification of Elements](https://github.com/WasiqB/coteafs-appium/wiki/Verification-of-Elements)
 * [Handling of Alerts](https://github.com/WasiqB/coteafs-appium/wiki/Handling-of-Alerts)
-* Handling Keyboards
+* [Hiding Keyboards](https://github.com/WasiqB/coteafs-appium/wiki/Hiding-keyboards)
 * Screenshots
 * Writing first Test
   * Sample Config File
