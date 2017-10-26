@@ -17,6 +17,7 @@
     * [Sample Setup Class][setup]
     * [Sample Activity Class][activity]
     * [Sample Action Class][action]
+    * [Sample Test Class][test]
 
 [home]: https://github.com/WasiqB/coteafs-appium/wiki
 [intro]: https://github.com/WasiqB/coteafs-appium/wiki/Introduction
@@ -36,3 +37,4 @@
 [setup]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Setup-Class
 [activity]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Activity-Class
 [action]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Action-Class
+[test]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Test-Class
