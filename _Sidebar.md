@@ -9,6 +9,7 @@
   * [Error Handling][error]
   * [Logging][logging]
   * [Verification of Elements][verification]
+  * [Handling of Alert][alerts]
 
 [home]: https://github.com/WasiqB/coteafs-appium/wiki
 [intro]: https://github.com/WasiqB/coteafs-appium/wiki/Introduction
@@ -20,3 +21,4 @@
 [error]: https://github.com/WasiqB/coteafs-appium/wiki/Error-Handling
 [logging]: https://github.com/WasiqB/coteafs-appium/wiki/Logging
 [verification]: https://github.com/WasiqB/coteafs-appium/wiki/Verification-of-Elements
+[alerts]: https://github.com/WasiqB/coteafs-appium/wiki/Handling-of-Alerts
