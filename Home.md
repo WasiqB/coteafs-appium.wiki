@@ -19,7 +19,7 @@ This wiki contains the following sections which elaborates the section in detail
   * [Sample Setup Class](https://github.com/WasiqB/coteafs-appium/wiki/Sample-Setup-Class)
   * [Sample Activity Class](https://github.com/WasiqB/coteafs-appium/wiki/Sample-Activity-Class)
   * [Sample Action Class](https://github.com/WasiqB/coteafs-appium/wiki/Sample-Action-Class)
-  * Sample Test Class
+  * [Sample Test Class](https://github.com/WasiqB/coteafs-appium/wiki/Sample-Test-Class)
 * Sample Projects for reference
 * Feedback
 * Roadmap
