@@ -1,0 +1,6 @@
+We will separate each of the following steps in it's individual sections and see how we can write tests easily and quickly:
+* Writing Config File
+* Writing Setup Class
+* Writing Activity Class
+* Writing Action Class
+* Writing Test Class
