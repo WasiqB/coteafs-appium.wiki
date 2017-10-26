@@ -8,6 +8,7 @@
     * [Supported Device settings][deviceSetting]
   * [Error Handling][error]
   * [Logging][logging]
+  * [Verification of Elements][verification]
 
 [home]: https://github.com/WasiqB/coteafs-appium/wiki
 [intro]: https://github.com/WasiqB/coteafs-appium/wiki/Introduction
@@ -18,3 +19,4 @@
 [deviceSetting]: https://github.com/WasiqB/coteafs-appium/wiki/Supported-Device-Settings
 [error]: https://github.com/WasiqB/coteafs-appium/wiki/Error-Handling
 [logging]: https://github.com/WasiqB/coteafs-appium/wiki/Logging
+[verification]: https://github.com/WasiqB/coteafs-appium/wiki/Verification-of-Elements
