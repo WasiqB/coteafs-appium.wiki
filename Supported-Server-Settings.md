@@ -1,5 +1,5 @@
 ### Server Config Lists
-Following is the server config list when **external** flag is OFF:
+Following is the server config list when **external** flag is ON:
 
 Key | Sample Value | Default Value | Description
 ----|--------------|---------------|------------
@@ -7,7 +7,7 @@ Key | Sample Value | Default Value | Description
 `port` | 4723 | 0 | Port Number
 `external` | true | false | true, if using external server run from terminal, else, if required for framework to start the server.
 
-Following is the Server Config list when **external** flag is ON:
+Following is the Server Config list when **external** flag is OFF:
 
 Key | Sample Value | Default Value | Mandatory | Description
 ----|--------------|---------------|-----------|------------
