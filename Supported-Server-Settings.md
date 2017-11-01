@@ -24,10 +24,10 @@ Key | Sample Value | Default Value | Mandatory | Description
 ### Server Arguments List
 Key | Sample Value | Default Value | Device | Description
 ----|--------------|---------------|--------|------------
-`log_level` | DEBUG, ERROR | ERROR | All | Log level for Server.
+`log_level` | DEBUG, ERROR | ERROR | All | Log level for Server. See the [LogLevel.java class][logLevel] for complete list of allowed values.
 `session_override` | true, false | false | All | Override the session
 `backend_retries` | Int | 3 | IOS | How many times to retry launching Instruments before saying it crashed or timed out.
-`bootstrap_port | Int | | Android | Port to use on device to talk to Appium.
+`bootstrap_port` | Int | | Android | Port to use on device to talk to Appium.
 `chrome_driver_port` | Int | | Android | Port upon which ChromeDriver will run.
 `chrome_driver_exe_path` | Path for driver | | Android | ChromeDriver executable full path.
 `ipa_absolute_path` | Path to ipa | | IOS | Absolute path to compiled .ipa file.
@@ -37,3 +37,5 @@ Key | Sample Value | Default Value | Device | Description
 `safari` | true, false | false | IOS | Use the safari app.
 `suppress_adb_kill_server` | true, false | false | Android | If set, prevents Appium from killing the adb server instance.
 `webkit_debug_proxy_port` | Int | | IOS | Local port used for communication with ios-webkit-debug-proxy.
+
+[logLevel]: https://github.com/WasiqB/coteafs-appium/blob/v-1.1.0-changes/src/main/java/com/github/wasiqb/coteafs/appium/config/LogLevel.java
