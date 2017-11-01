@@ -23,8 +23,11 @@ The DeviceElement class saves all the elements available on current Activity in 
 		.parent (login)
 		.using (By.className ("UIASecureTextField"));
     	// This is also the child element of login created above.
-	DeviceElement.create ("Login")
+	DeviceElement.create ("SignIn")
 		.parent (login)
 		.using (By.name ("Sign In"));
 ```
-The code snippet explains everything. If you still find difficult to understand, you can discuss it with me on my mailing list.
+The code snippet explains everything. If you still find difficult to understand, you can discuss it with me on my [mailing list][groups] or on our [Gitter chats][gitter].
+
+[groups]: https://groups.google.com/forum/#!forum/coteafs-appium
+[gitter]: https://gitter.im/wasiqb/coteafs-appium
