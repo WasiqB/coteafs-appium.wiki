@@ -8,6 +8,7 @@ This wiki contains the following sections which elaborates the section in detail
 * [Config File](https://github.com/WasiqB/coteafs-appium/wiki/Config-File)
   * [Supported Server settings](https://github.com/WasiqB/coteafs-appium/wiki/Supported-Server-Settings)
   * [Supported Device settings](https://github.com/WasiqB/coteafs-appium/wiki/Supported-Device-Settings)
+* [DeviceElement: Object Repository](https://github.com/WasiqB/coteafs-appium/wiki/DeviceElement:-Class-based-Object-Repository-(OR))
 * [Error Handling](https://github.com/WasiqB/coteafs-appium/wiki/Error-Handling)
 * [Logging](https://github.com/WasiqB/coteafs-appium/wiki/Logging)
 * [Verification of Elements](https://github.com/WasiqB/coteafs-appium/wiki/Verification-of-Elements)
