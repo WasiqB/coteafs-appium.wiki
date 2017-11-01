@@ -39,4 +39,4 @@
 [activity]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Activity-Class
 [action]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Action-Class
 [test]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Test-Class
-[deviceElement]: https://github.com/WasiqB/coteafs-appium/wiki/DeviceElement:-Class-based-Object-Repository-(OR)
+[deviceElement]: https://github.com/WasiqB/coteafs-appium/wiki/DeviceElement:-Object-Repository
