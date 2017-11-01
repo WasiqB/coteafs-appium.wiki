@@ -9,13 +9,14 @@ The DeviceElement class saves all the elements available on current Activity in 
 ### How to create DeviceElement for Login Activity?
 
 ```java
-                // This the root element as seen in Inspector.
-		final DeviceElement login = DeviceElement.create ("Login")	// <- You can specify any name you want. This will be refered from our tests. It is case sensitive.
-			.using (By.className ("UIAApplication"));	// <- Specify the locator you identified using the inspector.
+                // This is the root element as seen in Inspector. This can be any parent 
+                // displayed in inspector which contains all the other input elements.
+		final DeviceElement login = DeviceElement.create ("Login")	// <- create - You can specify any name you want. This will be refereed from our tests. It is case sensitive.
+			.using (By.className ("UIAApplication"));	// <- using - Specify the locator you identified using the inspector.
     		// This is the child element of login created above.
 		DeviceElement.create ("UserName")
-			.parent (login)		// <- Specify the parent of this element.
-			.index (1)		// <- Specify the index where this element will be found. can be skipped if there is only 1 element with the specified locator.
+			.parent (login)		// <- parent - Specify the parent of this element.
+			.index (1)		// <- index - Specify the index where this element will be found. can be skipped if there is only 1 element with the specified locator.
 			.using (By.className ("UIATextField"));
     		// This is also the child element of login created above.
 		DeviceElement.create ("Password")
@@ -27,3 +28,4 @@ The DeviceElement class saves all the elements available on current Activity in 
 			.using (By.name ("Sign In"));
 		// returning the root element.
 ```
+The code snippet explains everything. If you still find difficult to understand, you can discuss it with me on my mailing list.
