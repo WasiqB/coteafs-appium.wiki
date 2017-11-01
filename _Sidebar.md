@@ -6,6 +6,7 @@
   * [Config File][configFile]
     * [Supported Server settings][serverSetting]
     * [Supported Device settings][deviceSetting]
+  * [DeviceElement: Object Repository][deviceELement]
   * [Error Handling][error]
   * [Logging][logging]
   * [Verification of Elements][verification]
@@ -38,3 +39,4 @@
 [activity]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Activity-Class
 [action]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Action-Class
 [test]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Test-Class
+[deviceElement]: https://github.com/WasiqB/coteafs-appium/wiki/DeviceElement:-Class-based-Object-Repository-(OR)
