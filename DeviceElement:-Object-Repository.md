@@ -4,9 +4,11 @@ When we write Appium tests traditionally, locators tend to get scattered around 
 
 ## How does DeviceElement handles multiple elements?
 
-The DeviceElement class saves all the elements available on current Activity in hierarchical structure. Instead of finding all the elements on driver, it is mandatory to have a root element of that Activity as parent and all it's interactive elements as it's child. Let's see an example of how to create DeviceElement of a Login Activity.
+The DeviceElement class saves all the elements available on current Activity in hierarchical structure. Instead of finding all the elements on driver, it is mandatory to have a root element of that Activity as parent and all it's interactive elements as it's child.
 
-### How to create DeviceElement for Login Activity?
+## How to create DeviceElement for Login Activity?
+
+Let's see an example of how to create DeviceElement of a Login Activity.
 
 ```java
         // This is the root element as seen in Inspector. This can be any parent 
@@ -27,7 +29,8 @@ The DeviceElement class saves all the elements available on current Activity in 
 		.parent (login)
 		.using (By.name ("Sign In"));
 ```
-The code snippet explains everything. If you still find difficult to understand, you can discuss it with me on my [mailing list][groups] or on our [Gitter chats][gitter].
+
+The code snippet explains everything. If you still find it difficult to understand, you can discuss it with me on our [mailing list][groups] or on our [Gitter chats][gitter].
 
 [groups]: https://groups.google.com/forum/#!forum/coteafs-appium
 [gitter]: https://gitter.im/wasiqb/coteafs-appium
