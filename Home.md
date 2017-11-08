@@ -57,5 +57,5 @@ This wiki contains the following sections which elaborates the section in detail
 [sampleTest]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Test-Class
 [sampleProject]: #
 [feedback]: #
-[roadmap]: #
+[roadmap]: https://github.com/WasiqB/coteafs-appium/wiki/Roadmap
 [contributors]: https://github.com/WasiqB/coteafs-appium/wiki/Contributors
