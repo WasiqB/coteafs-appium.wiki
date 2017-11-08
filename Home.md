@@ -39,7 +39,7 @@ This wiki contains the following sections which elaborates the section in detail
 [deviceConfig]: https://github.com/WasiqB/coteafs-appium/wiki/Supported-Device-Settings
 [devices]: https://github.com/WasiqB/coteafs-appium/wiki/Supported-Devices
 [deviceActions]: https://github.com/WasiqB/coteafs-appium/wiki/Supported-Device-Actions
-[deviceActivity]: #
+[deviceActivity]: https://github.com/WasiqB/coteafs-appium/wiki/Available-Abstract-DeviceActivity-Classes
 [deviceActivityActions]: #
 [deviceElement]: https://github.com/WasiqB/coteafs-appium/wiki/DeviceElement:-Object-Repository
 [deviceElementActions]: #
