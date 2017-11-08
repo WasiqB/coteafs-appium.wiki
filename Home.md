@@ -38,7 +38,7 @@ This wiki contains the following sections which elaborates the section in detail
 [serverConfig]: https://github.com/WasiqB/coteafs-appium/wiki/Supported-Server-Settings
 [deviceConfig]: https://github.com/WasiqB/coteafs-appium/wiki/Supported-Device-Settings
 [devices]: https://github.com/WasiqB/coteafs-appium/wiki/Supported-Devices
-[deviceActions]: #
+[deviceActions]: https://github.com/WasiqB/coteafs-appium/wiki/Supported-Device-Actions
 [deviceActivity]: #
 [deviceActivityActions]: #
 [deviceElement]: https://github.com/WasiqB/coteafs-appium/wiki/DeviceElement:-Object-Repository
