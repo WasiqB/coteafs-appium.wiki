@@ -58,4 +58,4 @@ This wiki contains the following sections which elaborates the section in detail
 [sampleProject]: #
 [feedback]: #
 [roadmap]: #
-[contributors]: #
+[contributors]: https://github.com/WasiqB/coteafs-appium/wiki/Contributors
