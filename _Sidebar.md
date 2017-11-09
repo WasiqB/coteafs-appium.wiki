@@ -55,6 +55,6 @@
 [sampleAction]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Action-Class
 [sampleTest]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Test-Class
 [sampleProject]: #
-[feedback]: #
+[feedback]: https://github.com/WasiqB/coteafs-appium/wiki/Feedback
 [roadmap]: https://github.com/WasiqB/coteafs-appium/wiki/Roadmap
 [contributors]: https://github.com/WasiqB/coteafs-appium/wiki/Contributors
