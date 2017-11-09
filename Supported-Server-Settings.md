@@ -24,7 +24,7 @@ Key | Sample Value | Default Value | Mandatory | Description
 ### Server Arguments List
 Key | Sample Value | Default Value | Device | Description
 ----|--------------|---------------|--------|------------
-`log_level` | DEBUG, ERROR | ERROR | All | Log level for Server. See the [LogLevel.java class][logLevel] for complete list of allowed values.
+`log_level` | DEBUG, ERROR | ERROR | All | Log level for Server. See the list [below][logLevel] for complete list of allowed values.
 `session_override` | true, false | false | All | Override the session
 `backend_retries` | Int | 3 | IOS | How many times to retry launching Instruments before saying it crashed or timed out.
 `bootstrap_port` | Int | | Android | Port to use on device to talk to Appium.
@@ -38,4 +38,26 @@ Key | Sample Value | Default Value | Device | Description
 `suppress_adb_kill_server` | true, false | false | Android | If set, prevents Appium from killing the adb server instance.
 `webkit_debug_proxy_port` | Int | | IOS | Local port used for communication with ios-webkit-debug-proxy.
 
-[logLevel]: https://github.com/WasiqB/coteafs-appium/blob/v-1.1.0-changes/src/main/java/com/github/wasiqb/coteafs/appium/config/LogLevel.java
+### Supported Log Levels
+* `DEBUG`
+* `DEBUG_DEBUG`
+* `DEBUG_ERROR`
+* `DEBUG_INFO`
+* `DEBUG_WARN`
+* `ERROR`
+* `ERROR_DEBUG`
+* `ERROR_ERROR`
+* `ERROR_INFO`
+* `ERROR_WARN`
+* `INFO`
+* `INFO_DEBUG`
+* `INFO_ERROR`
+* `INFO_INFO`
+* `INFO_WARN`
+* `WARN`
+* `WARN_DEBUG`
+* `WARN_ERROR`
+* `WARN_INFO`
+* `WARN_WARN`
+
+[logLevel]: https://github.com/WasiqB/coteafs-appium/wiki/Supported-Server-Settings#supported-log-levels
