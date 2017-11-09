@@ -2,7 +2,7 @@ This is also another feature where you can just hide the keyboard when you are d
 ### Android
 ```java
 	. . .
-	final LoginActivity login = new LoginActivity (this.iosDevice);
+	final LoginActivity login = new LoginActivity (this.androidDevice);
 	login.onDevice ().hideKeyboard ();
 	. . .
 ```
