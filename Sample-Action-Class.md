@@ -27,7 +27,7 @@ public class TextEntryActivityActions extends AndroidActivityActions {
 			.tap ();
 
                 // There is value method available internally which will fetch the input value specified in our Tests thru addInputValue method.
-               // The key of the input value is same as Element name specified while creating the Element in the Activity Class.
+                // The key of the input value is same as Element name specified while creating the Element in the Activity Class.
 		setDate (value ("Date"));
 		entry.onElement ("Amount")
 			.enterText (value ("Amount"));
@@ -66,9 +66,3 @@ public class TextEntryActivityActions extends AndroidActivityActions {
 	}
 }
 ```
-### Other methods exposed by ActivityActions class are:
- Method Name | Description
--------------|------------
-`getDevice` | While return the currently used device instance
-`addInputValue` | Add input value by specifying the element name as key for corresponding Element.
-`value` | Will return the input value specified in our Tests
