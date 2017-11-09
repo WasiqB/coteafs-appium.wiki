@@ -15,19 +15,19 @@ Following is the list of actions common on all the devices:
 * `zoom`: This will zoom in to the current activity by specified distance from center of the screen to the device screen borders.
 
 ### Swipe Directions available
-1. RIGHT
-1. LEFT
-1. UP
-1. DOWN
+1. `RIGHT`
+1. `LEFT`
+1. `UP`
+1. `DOWN`
 
 ### Swipe distance from center to border available
-1. QUARTER
-1. HALF
-1. THREE_QUARTER
-1. FULL
+1. `QUARTER`
+1. `HALF`
+1. `THREE_QUARTER`
+1. `FULL`
 
 ### Android specific actions
-* 'currentActivity`: Gets the name of current activity.
+* `currentActivity`: Gets the name of current activity.
 * `handlePermissionAlert`: Handles Android permission alert by tapping on specified `Allow` or `Deny` buttons.
 * `isLocked`: Returns boolean value by checking if the device is locked or no.
 * `lock`: This will lock the device.
