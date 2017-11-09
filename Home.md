@@ -55,7 +55,7 @@ This wiki contains the following sections which elaborates the section in detail
 [sampleActivity]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Activity-Class
 [sampleAction]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Action-Class
 [sampleTest]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Test-Class
-[sampleProject]: #
-[feedback]: #
+[sampleProject]: https://github.com/WasiqB/coteafs-appium/wiki/Sample-Projects
+[feedback]: https://github.com/WasiqB/coteafs-appium/wiki/Feedback
 [roadmap]: https://github.com/WasiqB/coteafs-appium/wiki/Roadmap
 [contributors]: https://github.com/WasiqB/coteafs-appium/wiki/Contributors
