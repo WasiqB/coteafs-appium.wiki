@@ -1,1 +1,1 @@
-**Copyright (c) 2017, Wasiq Bhamla.**
+**Copyright :copyright: 2017, Wasiq Bhamla.**
