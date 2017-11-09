@@ -47,4 +47,11 @@ Here I've illustrated the use in the Tests class.
 	. . .
 ```
 
+### Other methods exposed by ActivityActions class are:
+ Method Name | Description
+-------------|------------
+`getDevice` | While return the currently used device instance
+`addInputValue` | Add input value by specifying the element name as key for corresponding Element.
+`value` | Will return the input value specified in our Tests
+
 [deviceActivity]: https://github.com/WasiqB/coteafs-appium/wiki/Available-Abstract-DeviceActivity-Classes
