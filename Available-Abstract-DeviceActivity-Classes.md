@@ -1,7 +1,7 @@
 To introduce Page object flavor in our tests, we have Abstract Activity classes at your disposal for each type of supported devices which you can use to create pages for each Activity under test. The available Abstract classes are listed below:
-* AndroidActivity
-* IOSActivity
-* WindowsActivity
+* `AndroidActivity`
+* `IOSActivity`
+* `WindowsActivity`
 
 ### How to write an Activity?
 I will demonstrate the use of DeviceActivity by assuming that we are working on Android Device and the Activity is LoginActivity.
@@ -37,6 +37,6 @@ public class LoginActivity extends AndroidActivity {
 }
 ```
 
-As we can see, we need to create a DeviceElement object in `prepare` method which is an abstract method where the object will be a root object which will have user interactive elements as it's child. To know more about DeviceElement, [see here][deviceElement].
+As we can see, we need to create a `DeviceElement` object in `prepare` method which is an abstract method where the object will be a root object which will have user interactive elements as it's child. To know more about DeviceElement, [see here][deviceElement].
 
 [deviceElement]: https://github.com/WasiqB/coteafs-appium/wiki/DeviceElement:-Object-Repository
