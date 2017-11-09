@@ -4,10 +4,11 @@ Following is the list of exception and their events of occurring:
 
 Exception | Events
 ----------|-------
-`AppiumConfigFileNotFoundError` | When Config file is not found.
-`AppiumConfigNotLoadedError` | When some error occurs while loading the config file.
+`AppiumConfigFileNotFoundError` | **Deprecated** - When Config file is not found.
+`AppiumConfigNotLoadedError` | **Deprecated** - When some error occurs while loading the config file.
 `AppiumConfigParameterNotFoundError` | When the config file is missing mandatory params.
 `AppiumServerAlreadyRunningError` | When Appium server is already running.
+`AppiumServerLogFileError` | When there is error while deleting previous server logs.
 `AppiumServerNotRunningError` | When Appium server is not running.
 `AppiumServerNotStartingError` | When there is Error while starting the server.
 `AppiumServerNotStoppingError` | When there is Error while stopping the server.
