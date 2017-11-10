@@ -8,7 +8,7 @@ It is possible to do assertion on any device element without writing any asserti
 		.textShouldBeEqualTo ("$0.1");
 	. . .
 ```
-**Neat and clean, is'nt it??**
+**Neat and clean, isn't it??**
 
 Following is the list of verification methods available:
 
