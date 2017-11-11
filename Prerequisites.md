@@ -2,7 +2,7 @@ When using **coteafs-appium**, make sure that following tech-stack is available 
 ### Environments:
 Any of the following:
 1. Mac OSX 10+ (Mandatory for iOS testing)
-2. Windows 8+
+2. Windows 7+
 3. Linux
 ### Tools:
 Following tools need to be installed before using this framework:
