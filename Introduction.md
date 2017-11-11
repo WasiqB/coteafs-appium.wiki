@@ -6,8 +6,8 @@ Using Appium directly is not easy. And to make tests maintainable while using Ap
 When you start using **coteafs-appium** you will straight away see the benefits. But if you want to know the benefits before using it then checkout the following highlights of the Framework:
 * Scripting time is reduced by more than half.
 * It enforces Page object model style of coding.
-* It seamlessly supports almost all the devices available in the market including to be launched **iPhone X**.
-* It allows to test multiple devices simultaneously.
+* It seamlessly supports almost all the devices available in the market including latest **iPhone X**.
+* It allows parallel or sequential execution on multiple devices.
 * It provides Activity actions modularization through it's abstract Action class.
 * It allows configurable customization of delays between actions, screenshots, capabilities of the apps, etc.
 * It has inbuilt micro logging which logs all the user actions thus making it easier to diagnose the issue.
