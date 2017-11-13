@@ -42,7 +42,7 @@ This wiki contains the following sections which elaborates the section in detail
 [deviceActivity]: https://github.com/WasiqB/coteafs-appium/wiki/Available-Abstract-DeviceActivity-Classes
 [deviceActivityActions]: https://github.com/WasiqB/coteafs-appium/wiki/Available-Abstract-DeviceActivityActions-Classes
 [deviceElement]: https://github.com/WasiqB/coteafs-appium/wiki/DeviceElement:-Object-Repository
-[deviceElementActions]: #
+[deviceElementActions]: https://github.com/WasiqB/coteafs-appium/wiki/Supported-Element-Actions
 [error]: https://github.com/WasiqB/coteafs-appium/wiki/Error-Handling
 [logging]: https://github.com/WasiqB/coteafs-appium/wiki/Logging
 [verification]: https://github.com/WasiqB/coteafs-appium/wiki/Verification-of-Elements
