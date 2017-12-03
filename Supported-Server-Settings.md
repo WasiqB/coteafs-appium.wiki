@@ -37,6 +37,8 @@ Key | Sample Value | Default Value | Device | Description
 `safari` | true, false | false | IOS | Use the safari app.
 `suppress_adb_kill_server` | true, false | false | Android | If set, prevents Appium from killing the adb server instance.
 `webkit_debug_proxy_port` | Int | | IOS | Local port used for communication with ios-webkit-debug-proxy.
+`callback_ip` | String | | Android | Callback IP address.
+`callback_port` | Int | | Android | Callback Port
 
 ### Supported Log Levels
 * `DEBUG`
