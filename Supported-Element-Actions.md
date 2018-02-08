@@ -10,6 +10,7 @@ Following is the list of actions common on all the device elements:
 * `appendText`: This method will append text to the end of the string in the text box without clearing any existing text.
 * `clear`: This will clear the entered text or selection on the element.
 * `click`: It is similar to tap but more useful for web testing. **It is recommended to use tap instead.**
+* `doubleTap`: Double taps on an element.
 * `enabled`: It checks and returns the element state whether it is enabled or not.
 * `enterText`: It will clear any existing text and will write the specified string.
 * `getDevice`: It returns the current device instance under test.
