@@ -17,9 +17,14 @@ Following is the list of actions common on all the device elements:
 * `longPress`: It will long press on the element until context menu appears.
 * `pinch`: **This action is not yet implemented.**
 * `selected`: It checks and return the state whether the element is selected or not.
-* `swipe`: **This action is not yet implemented.**
+* `swipe`: It will swipe on the co-ordinates inside the element starting at the specified border of the element (LEFT, RIGHT, UP, DOWN, CENTER) and swiping up-to the distance specified from the starting position.
 * `tap`: It will tap on the element.
 * `text`: It will return the text on the element.
 * `visible`: It checks and return the state whether the element is visible or not.
 * `zoom`: **This action is not yet implemented.**
 * `verifyThat`: It returns the verification instance which we can use to perform assertions on the elements.
+
+### Known issue and workarounds
+* **Swipe Down:**
+  * **Issue:** When swiping on element with finger on top border doesn't swipes from top to down but instead swipes down to top. Same is also reported to Appium team [#827](https://github.com/appium/java-client/issues/827).
+  * **Workaround:** In coteafs-appium, it has handled the workaround for the issue by starting 5 pixels away from border.
